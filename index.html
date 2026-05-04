@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infographic: ສະຫຼຸບຜົນປະເມີນງານພົບປະ ອດວຈ 89-90</title>
+    
+    <!-- Google Fonts: Noto Sans Lao -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Lao:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Chart.js Plugin Data Labels -->
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Noto Sans Lao"', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            light: '#4f46e5', // Indigo 600
+                            DEFAULT: '#3730a3', // Indigo 800
+                            dark: '#1e1b4b', // Indigo 950
+                            accent: '#f59e0b', // Amber 500
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #f3f4f6;
+            -webkit-font-smoothing: antialiased;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #f59e0b, #fbbf24);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="text-gray-800 pb-12">
+
+    <!-- Header Section -->
+    <header class="bg-gradient-to-br from-brand-dark via-brand to-brand-light text-white py-16 px-4 relative overflow-hidden rounded-b-3xl shadow-xl">
+        <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');"></div>
+        <div class="max-w-5xl mx-auto text-center relative z-10">
+            <div class="inline-flex items-center justify-center p-3 bg-white/20 rounded-full mb-4 backdrop-blur-sm">
+                <i class="fas fa-graduation-cap text-3xl text-brand-accent"></i>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-4 leading-tight">ສະຫຼຸບຜົນການປະເມີນ <br><span class="gradient-text">ງານພົບປະສິດເກົ່າ ອດວຈ 1989-1990</span></h1>
+            <p class="text-xl text-blue-100 font-medium">ສຽງສະທ້ອນຈາກໝູ່ເພື່ອນ ເພື່ອກ້າວໄປສູ່ງານຄັ້ງຕໍ່ໄປທີ່ດີກວ່າເກົ່າ</p>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-5xl mx-auto px-4 -mt-10 relative z-20">
+        
+        <!-- Key Stats Row -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <!-- Stat 1 -->
+            <div class="glass-card rounded-2xl p-6 text-center transform hover:-translate-y-1 transition-transform duration-300">
+                <div class="w-14 h-14 mx-auto bg-blue-100 text-blue-600 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-users text-2xl"></i>
+                </div>
+                <h3 class="text-gray-500 text-sm font-semibold mb-1 uppercase tracking-wider">ຈຳນວນຜູ້ຕອບແບບສອບຖາມ</h3>
+                <div class="text-4xl font-bold text-brand-dark mb-2">21 <span class="text-lg text-gray-500 font-normal">ທ່ານ</span></div>
+                <p class="text-sm text-gray-600">ຕົວແທນຈາກສຽງສ່ວນຫຼາຍ</p>
+            </div>
+            
+            <!-- Stat 2 -->
+            <div class="glass-card rounded-2xl p-6 text-center transform hover:-translate-y-1 transition-transform duration-300 border-t-4 border-t-green-500">
+                <div class="w-14 h-14 mx-auto bg-green-100 text-green-600 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-smile-beam text-2xl"></i>
+                </div>
+                <h3 class="text-gray-500 text-sm font-semibold mb-1 uppercase tracking-wider">ຄວາມພໍໃຈລວມ (ດີ-ດີທີ່ສຸດ)</h3>
+                <div class="text-4xl font-bold text-green-600 mb-2">90%</div>
+                <p class="text-sm text-gray-600">ມ່ວນຊື່ນ ແລະ ປະທັບໃຈຫຼາຍ</p>
+            </div>
+
+            <!-- Stat 3 -->
+            <div class="glass-card rounded-2xl p-6 text-center transform hover:-translate-y-1 transition-transform duration-300 border-t-4 border-t-brand-accent">
+                <div class="w-14 h-14 mx-auto bg-amber-100 text-amber-600 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-star text-2xl"></i>
+                </div>
+                <h3 class="text-gray-500 text-sm font-semibold mb-1 uppercase tracking-wider">ການເຮັດວຽກຂອງຄະນະຈັດງານ</h3>
+                <div class="text-4xl font-bold text-brand-accent mb-2">100%</div>
+                <p class="text-sm text-gray-600">ປະຕິບັດໜ້າທີ່ໄດ້ດີເໝາະສົມ</p>
+            </div>
+        </div>
+
+        <!-- Charts Section 1 -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+            <!-- Chart: Venue & Food -->
+            <div class="glass-card rounded-2xl p-6 lg:p-8">
+                <h2 class="text-2xl font-bold text-brand-dark mb-6 flex items-center">
+                    <i class="fas fa-map-marker-alt text-red-500 mr-3"></i> ສະຖານທີ່ ແລະ ການບໍລິການ
+                </h2>
+                <div class="relative h-64 w-full">
+                    <canvas id="venueChart"></canvas>
+                </div>
+                <div class="mt-6 bg-red-50 rounded-lg p-4 border border-red-100">
+                    <p class="text-sm text-red-800 flex items-start">
+                        <i class="fas fa-exclamation-circle mt-1 mr-2"></i>
+                        <span><strong class="font-semibold">ຈຸດທີ່ຕ້ອງປັບປຸງດ່ວນ:</strong> 38% ຂອງຜູ້ຮ່ວມງານເຫັນວ່າສະຖານທີ່ "ຄັບແຄບເກີນໄປ" ຍ່າງໄປມາຫາສູ່ກັນຍາກ ແລະ ບໍ່ມີພື້ນທີ່ສຳລັບກິດຈະກຳ.</span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Chart: Frequency -->
+            <div class="glass-card rounded-2xl p-6 lg:p-8">
+                <h2 class="text-2xl font-bold text-brand-dark mb-6 flex items-center">
+                    <i class="fas fa-calendar-check text-blue-500 mr-3"></i> ຄວາມຖີ່ໃນການຈັດງານ
+                </h2>
+                <div class="relative h-64 w-full">
+                    <canvas id="freqChart"></canvas>
+                </div>
+                <p class="text-sm text-gray-600 text-center mt-4">
+                    ສຽງສ່ວນຫຼາຍ <strong class="text-brand-dark">57%</strong> ສະເໜີໃຫ້ຈັດທຸກໆ <strong class="text-brand-accent">2 ປີ</strong> ຕໍ່ໜຶ່ງຄັ້ງ, ໂດຍເນັ້ນຊ່ວງເດືອນ <strong class="text-brand-dark">ພະຈິກ - ທັນວາ</strong>.
+                </p>
+            </div>
+        </div>
+
+        <!-- Suggestions Section -->
+        <div class="glass-card rounded-2xl p-6 lg:p-8 relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-8 opacity-5 text-brand-dark text-9xl pointer-events-none">
+                <i class="fas fa-lightbulb"></i>
+            </div>
+            
+            <h2 class="text-3xl font-bold text-brand-dark mb-8 flex items-center">
+                <i class="fas fa-clipboard-list text-brand-accent mr-4"></i> ຂໍ້ສະເໜີແນະເພື່ອງານຄັ້ງຕໍ່ໄປ
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Suggestion Item -->
+                <div class="flex p-4 rounded-xl bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="flex-shrink-0 mt-1">
+                        <div class="w-10 h-10 rounded-full bg-indigo-100 text-brand flex items-center justify-center">
+                            <i class="fas fa-building text-lg"></i>
+                        </div>
+                    </div>
+                    <div class="ml-4">
+                        <h4 class="text-lg font-bold text-gray-800 mb-1">ສະຖານທີ່ກວ້າງຂວາງຂຶ້ນ</h4>
+                        <p class="text-gray-600 text-sm">ຊອກຫາສະຖານທີ່ທີ່ກວ້າງຂວາງ, ບ່ອນຈອດລົດສະດວກສະບາຍ. ອາດພິຈາລະນາຈັດໂຕະແບບບຸບເຟ້ (Buffet) ເພື່ອໃຫ້ຍ່າງຕັກອາຫານ ແລະ ພົບປະກັນງ່າຍຂຶ້ນ.</p>
+                    </div>
+                </div>
+
+                <!-- Suggestion Item -->
+                <div class="flex p-4 rounded-xl bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="flex-shrink-0 mt-1">
+                        <div class="w-10 h-10 rounded-full bg-green-100 text-green-600 flex items-center justify-center">
+                            <i class="fas fa-clock text-lg"></i>
+                        </div>
+                    </div>
+                    <div class="ml-4">
+                        <h4 class="text-lg font-bold text-gray-800 mb-1">ການແຈ້ງການ ແລະ ກະກຽມ</h4>
+                        <p class="text-gray-600 text-sm">ຄວນແຈ້ງໝູ່ເພື່ອນລ່ວງໜ້າ 1-2 ເດືອນ. ຈັດກອງປະຊຸມວາງແຜນຮ່ວມກັບ "ຫົວກຸ່ມແຕ່ລະຫ້ອງ" ກ່ອນຈັດງານ ເພື່ອຄວາມເປັນລະບຽບ ແລະ ແບ່ງໜ້າທີ່ກັນຊັດເຈນ.</p>
+                    </div>
+                </div>
+
+                <!-- Suggestion Item -->
+                <div class="flex p-4 rounded-xl bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="flex-shrink-0 mt-1">
+                        <div class="w-10 h-10 rounded-full bg-pink-100 text-pink-600 flex items-center justify-center">
+                            <i class="fas fa-music text-lg"></i>
+                        </div>
+                    </div>
+                    <div class="ml-4">
+                        <h4 class="text-lg font-bold text-gray-800 mb-1">ກິດຈະກຳສ້າງຄວາມສາມັກຄີ</h4>
+                        <p class="text-gray-600 text-sm">ເພີ່ມວາລະ "ແນະນຳຕົວ", ຈັດກິດຈະກຳກິລາສີ ຫຼື ຫຼິ້ນເກມຍ້ອນຍຸກ 90s (ເຊັ່ນ: ດຶກແປັກ, ຫົວປ່ອງຂໍ່, ເປົ່າຢາງ) ແລະ ເພີ່ມພື້ນທີ່ສຳລັບຮ້ອງເພງ-ຟ້ອນ.</p>
+                    </div>
+                </div>
+
+                <!-- Suggestion Item -->
+                <div class="flex p-4 rounded-xl bg-white shadow-sm border border-gray-100 hover:shadow-md transition-shadow">
+                    <div class="flex-shrink-0 mt-1">
+                        <div class="w-10 h-10 rounded-full bg-amber-100 text-amber-600 flex items-center justify-center">
+                            <i class="fas fa-tshirt text-lg"></i>
+                        </div>
+                    </div>
+                    <div class="ml-4">
+                        <h4 class="text-lg font-bold text-gray-800 mb-1">ສັນຍາລັກລຸ້ນ</h4>
+                        <p class="text-gray-600 text-sm">ສະເໜີໃຫ້ມີການອອກແບບໂລໂກ້ (Logo) ປະຈຳລຸ້ນ ແລະ ຈັດທຳ "ເສື້ອລຸ້ນ" ເພື່ອໃສ່ຮ່ວມກັນໃນງານພົບປະຄັ້ງຕໍ່ໄປ.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-12 text-center text-gray-500 text-sm pb-8">
+            <p>ຈັດທຳໂດຍ ຫົວໜ້າຊົມລົມນັກຮຽນເກົ່າ • ຂອບໃຈທຸກທ່ານທີ່ເຂົ້າຮ່ວມ ແລະ ໃຫ້ຂໍ້ສະເໜີແນະ</p>
+            <p class="mt-1">ຮັກແພງ ແລະ ຄິດຮອດສະເໝີ ໝູ່ເພື່ອນ ອດວຈ 1989-1990</p>
+        </footer>
+
+    </main>
+
+    <!-- Chart Configuration Scripts -->
+    <script>
+        // Register DataLabels Plugin
+        Chart.register(ChartDataLabels);
+
+        // Common font settings for Lao language
+        const laoFont = "'Noto Sans Lao', sans-serif";
+        Chart.defaults.font.family = laoFont;
+        Chart.defaults.color = '#4b5563';
+
+        // 1. Venue Chart (Donut)
+        const ctxVenue = document.getElementById('venueChart').getContext('2d');
+        new Chart(ctxVenue, {
+            type: 'doughnut',
+            data: {
+                labels: ['ເໝາະສົມ / ເໝາະສົມທີ່ສຸດ', 'ບໍ່ເໝາະສົມ (ຄັບແຄບເກີນໄປ)'],
+                datasets: [{
+                    data: [62, 38], // 13 vs 8
+                    backgroundColor: ['#10b981', '#ef4444'],
+                    borderWidth: 0,
+                    hoverOffset: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '65%',
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: { padding: 20, font: { family: laoFont, size: 14 } }
+                    },
+                    datalabels: {
+                        color: '#ffffff',
+                        font: { weight: 'bold', size: 16 },
+                        formatter: (value) => {
+                            return value + '%';
+                        }
+                    },
+                    tooltip: {
+                        bodyFont: { family: laoFont },
+                        titleFont: { family: laoFont }
+                    }
+                }
+            }
+        });
+
+        // 2. Frequency Chart (Bar)
+        const ctxFreq = document.getElementById('freqChart').getContext('2d');
+        new Chart(ctxFreq, {
+            type: 'bar',
+            data: {
+                labels: ['ທຸກໆ 1 ປີ', 'ທຸກໆ 2 ປີ', 'ທຸກໆ 3 ປີ', 'ທຸກໆ 5 ປີ'],
+                datasets: [{
+                    label: 'ຈຳນວນຄົນ (ທ່ານ)',
+                    data: [7, 12, 1, 1],
+                    backgroundColor: [
+                        '#60a5fa', // Blue 400
+                        '#3b82f6', // Blue 500 (Highest)
+                        '#93c5fd', // Blue 300
+                        '#bfdbfe'  // Blue 200
+                    ],
+                    borderRadius: 6,
+                    borderSkipped: false,
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: { stepSize: 2, font: { family: laoFont } },
+                        grid: { borderDash: [4, 4], color: '#e5e7eb' }
+                    },
+                    x: {
+                        ticks: { font: { family: laoFont, size: 14 } },
+                        grid: { display: false }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    datalabels: {
+                        anchor: 'end',
+                        align: 'top',
+                        color: '#374151',
+                        font: { weight: 'bold', size: 14 },
+                        formatter: (value) => value + ' ທ່ານ'
+                    },
+                    tooltip: {
+                        bodyFont: { family: laoFont },
+                        titleFont: { family: laoFont }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
